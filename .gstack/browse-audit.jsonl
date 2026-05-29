@@ -1,0 +1,4 @@
+{"ts":"2026-05-03T02:09:49.442Z","cmd":"goto","args":"http://localhost:3001","origin":"http://localhost:3001/","durationMs":54,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-05-03T02:09:49.812Z","cmd":"screenshot","args":"/tmp/sovereign-review.png","origin":"http://localhost:3001/","durationMs":227,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-05-03T02:09:49.958Z","cmd":"scroll","args":"","origin":"http://localhost:3001/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-05-03T02:09:50.281Z","cmd":"screenshot","args":"/tmp/sovereign-review-grid.png","origin":"http://localhost:3001/","durationMs":181,"status":"ok","hasCookies":false,"mode":"launched"}

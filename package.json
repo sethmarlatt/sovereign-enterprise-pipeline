@@ -1,0 +1,24 @@
+{
+  "name": "sovereign-enterprise-pipeline",
+  "version": "1.0.0",
+  "description": "Nightly content intelligence pipeline for Sovereign Enterprise",
+  "main": "pipeline.js",
+  "scripts": {
+    "start": "node pipeline.js",
+    "dry-run": "node pipeline.js --dry-run",
+    "dev": "node pipeline.js --dry-run",
+    "review": "node review.js",
+    "publish": "node publish.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.36.3",
+    "axios": "^1.7.9",
+    "express": "^4.21.2",
+    "open": "^10.1.0",
+    "rss-parser": "^3.13.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
